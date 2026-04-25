@@ -1,0 +1,4 @@
+step,rows,removed
+initial_rows,2000,0
+remove_empty_input_or_target,2000,0
+drop_duplicate_input_target_pairs,2000,0

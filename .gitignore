@@ -47,6 +47,18 @@ data/processed/*.pkl
 data/processed/*.npy
 data/processed/*.npz
 
+# Keep key CP1 artifacts for review
+!data/processed/cp1_experiments.csv
+!data/processed/cp1_processing_steps.csv
+!data/processed/cp1_metadata.json
+!data/processed/train.csv
+!data/processed/val.csv
+!data/processed/test.csv
+!data/processed/llm_runs/**/model_config.csv
+!data/processed/llm_runs/**/predictions.csv
+!report/images/**
+!notebooks/*.ipynb
+
 # Keep directory structure
 !data/raw/.gitkeep
 !data/processed/.gitkeep
@@ -54,6 +66,7 @@ data/processed/*.npz
 # =============================================================================
 # Models — large binary files
 # =============================================================================
+models/**
 models/*.pkl
 models/*.joblib
 models/*.h5
@@ -63,14 +76,9 @@ models/*.onnx
 !models/.gitkeep
 
 # =============================================================================
-# Reports — figures are regenerated, but keep CSV
+# Report artifacts
 # =============================================================================
-reports/figures/*.png
-reports/figures/*.jpg
-reports/figures/*.svg
-reports/figures/*.pdf
-!reports/figures/.gitkeep
-# ablation_table.csv must be committed — do NOT add it here
+# Current report assets are stored in report/images and should be committed.
 
 # =============================================================================
 # OS

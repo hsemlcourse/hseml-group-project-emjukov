@@ -1,0 +1,2 @@
+name,model_id,local_dir,learning_rate,max_input_length,max_target_length
+flan_t5_small,google/flan-t5-small,models/flan_t5_small,0.0002,128,192

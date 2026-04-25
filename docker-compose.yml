@@ -1,0 +1,8 @@
+services:
+  cp1-pipeline:
+    build: .
+    environment:
+      HF_TOKEN: ${HF_TOKEN}
+    volumes:
+      - ./:/app
+    command: python -m src.modeling --sample-size 12000

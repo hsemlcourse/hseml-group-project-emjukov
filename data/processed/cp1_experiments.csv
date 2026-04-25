@@ -1,0 +1,2 @@
+model,model_id,model_source,lora_applied,train_samples,val_samples,test_samples,train_runtime_sec,bleu,rougeL
+flan_t5_small,google/flan-t5-small,models\flan_t5_small,True,120,40,40,99.106,0.0034,10.8729

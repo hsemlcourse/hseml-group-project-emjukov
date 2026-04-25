@@ -1,0 +1,2 @@
+name,model_id,local_dir,learning_rate,max_input_length,max_target_length
+t5_small,t5-small,models/t5_small,0.0002,128,192
